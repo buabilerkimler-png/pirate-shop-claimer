@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "name": "Pirate Shop Claimer",
+  "version": "1.0.0",
+  "description": "Scans the Fortnite Item Shop (including Jam Tracks) and claims all free 0 V-Bucks items across up to 100 parallel tabs.",
+  "permissions": [
+    "tabs",
+    "*://*.fortnite.com/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.fortnite.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    "token.png",
+    "banner.jpg"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pirate-shop-claimer@users.noreply.github.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
