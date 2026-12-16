@@ -1,5 +1,7 @@
 # Pirate Shop Claimer
 
+**English** | [Türkçe](README.tr.md)
+
 Browser extension that scans the Fortnite web Item Shop (`fortnite.com/item-shop`), separates already-owned, paid, and free (`0 V-Bucks`) items, and claims all unclaimed free items in parallel tabs when Pirate Shop Access is active.
 
 Works on **Zen Browser / Firefox** (Manifest V2) and **Chrome / Edge / Brave** (Manifest V3).
@@ -12,15 +14,6 @@ Works on **Zen Browser / Firefox** (Manifest V2) and **Chrome / Edge / Brave** (
 - **Parallel tab pool:** Configurable from `1` visible tab up to `25`, `50`, or `100` parallel background tabs with automatic retry for failed items and chunked tab cleanup.
 - **0 V-Bucks safety guard:** Only clicks purchase/confirm buttons verified as `0 V-Bucks` / `Free`, skips real-money packs and Gift buttons, and stops immediately if your V-Bucks balance drops.
 - **Bilingual shop detection:** English UI with automatic detection for both English and Turkish Fortnite web shop labels (`Owned` / `VAR`, `Free` / `ÜCRETSİZ`).
-
-## Screenshots
-
-Add screenshots of the extension panel in `docs/screenshots/` and update the links below:
-
-<!--
-![Panel Overview](docs/screenshots/panel.png)
-![Scan Results](docs/screenshots/scan.png)
--->
 
 ## Installation
 
@@ -58,10 +51,9 @@ pirate-shop-claimer/
 ├── extension/
 │   ├── firefox/      # Manifest V2 (Zen Browser & Firefox)
 │   └── chromium/     # Manifest V3 (Chrome, Edge, Brave)
-├── docs/
-│   └── screenshots/
 ├── LICENSE
-└── README.md
+├── README.md
+└── README.tr.md
 ```
 
 ## Disclaimer
